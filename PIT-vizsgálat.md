@@ -5,12 +5,12 @@ Csak azok a tesztek futnak le egy mutánsra, amik lefedik az adott mutációt.
 ## Különbség a Pit és a Major közt
 A két mutációs tesztelő eszköz közötti legnagyobb különbség az, hogy a Pit a memóriában hajtja végre a változásokat, míg a Major a mutációkat egy saját fordító segítségével belefordítja a bájtkódba (és ez a lemezre is íródik):
 
-`public int eval(int x){
-int a = 3, b = 1, y;
-y = (M_NO==1)? a + x:
-(M_NO==2)? a / x:
-(M_NO==3)? a % x:
-a * x; // original
-y += b;
-return y;
+`public int eval(int x){  
+  int a = 3, b = 1, y;  
+  y = (M_NO==1)? a + x:  
+      (M_NO==2)? a / x:  
+      (M_NO==3)? a % x:  
+  a * x; // original  
+  y += b;  
+  return y;  
 }`
