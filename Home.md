@@ -8,6 +8,6 @@ A mutációs operátorok változtatására az egyes csomagok eredményei eltér�
 Úgy tűnik, a Major fordítója régebbi Java verziót használ, nem ismeri a Lambda kifejezéseket. Mivel ezeket használtuk a kódban, a programunk nem fordult le a Major-ral.
 ## 3-4.hét
 Folyamatábra a mutációs testelésről  
-Lépések, opciók, lehetséges eszközök (bytecode manipuáció)  
+Lépések, opciók, lehetséges eszközök (bytecode manipuáció egyszerű program)  
 egyszerű eszköz tervezése  
 (virtuális gépes major)
