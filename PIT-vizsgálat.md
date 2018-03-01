@@ -14,3 +14,5 @@ A két mutációs tesztelő eszköz közötti legnagyobb különbség az, hogy a
         y += b;  
         return y;  
       }
+
+A Major továbbá egy régebbi Java verziót használ, ami sajnos nem ismeri a Lambda kifejezéseket.
