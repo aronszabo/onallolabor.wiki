@@ -9,5 +9,6 @@ A mutációs operátorok változtatására az egyes csomagok eredményei eltér�
 ## 3-4.hét
 Folyamatábra a mutációs testelésről  
 Lépések, opciók, lehetséges eszközök (bytecode manipuáció egyszerű program)  
+shell script a tesztfuttatásra (mvn)  
 egyszerű eszköz tervezése  
 (virtuális gépes major)
