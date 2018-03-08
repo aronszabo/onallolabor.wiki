@@ -19,3 +19,5 @@ Valószínűleg, mivel úgy látom az ASM képes modellt alkotni a vizsgált byt
 Úgy látom, egy meglévő operátor készletet könnyen ki lehet egészíteni továbbiakkal, úgyhogy ezt a részt a projekt legvégén finomhangolnám. Kezdésnek elég lehet egy néhány operátorból álló készlet.
 # Mutációk beillesztése kódba
 Erre csupán azt az egy példát találtam a meglévő eszközöknél, hogy a mutációkat elágazás-struktúrába teszi, és az aktuális mutáció flagek segítségével állítható be. Így nem kell az összes mutánst külön legenerálni, ami minden szempontból költségesebb művelet volna, és futtatás közben akkora előnyt nem jelent az elágazások hiánya.
+# "Junk" mutációk kiszűrése
+Erre a lépésre szükség lehet, ha széles operátorkészlettel dolgozunk és véges erőforrással. ...
