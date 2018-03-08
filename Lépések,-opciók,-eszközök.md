@@ -16,5 +16,6 @@ A módszer lényege az, hogy a teszt/tesztkészlet nevéből konvenciók alapjá
 ## Döntés
 Valószínűleg, mivel úgy látom az ASM képes modellt alkotni a vizsgált bytekódról, statikus analízisre is alkalmas lehet, sőt egyúttal a mutációkat is el lehet végezni.
 # Mutációs operátorok
+Úgy látom, egy meglévő operátor készletet könnyen ki lehet egészíteni továbbiakkal, úgyhogy ezt a részt a projekt legvégén finomhangolnám. Kezdésnek elég lehet egy néhány operátorból álló készlet.
 # Mutációk beillesztése kódba
 Erre csupán azt az egy példát találtam a meglévő eszközöknél, hogy a mutációkat elágazás-struktúrába teszi, és az aktuális mutáció flagek segítségével állítható be. Így nem kell az összes mutánst külön legenerálni, ami minden szempontból költségesebb művelet volna, és futtatás közben akkora előnyt nem jelent az elágazások hiánya.
