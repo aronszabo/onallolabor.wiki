@@ -20,4 +20,6 @@ Valószínűleg, mivel úgy látom az ASM képes modellt alkotni a vizsgált byt
 # Mutációk beillesztése kódba
 Erre csupán azt az egy példát találtam a meglévő eszközöknél, hogy a mutációkat elágazás-struktúrába teszi, és az aktuális mutáció flagek segítségével állítható be. Így nem kell az összes mutánst külön legenerálni, ami minden szempontból költségesebb művelet volna, és futtatás közben akkora előnyt nem jelent az elágazások hiánya.
 # "Junk" mutációk kiszűrése
-Erre a lépésre szükség lehet, ha széles operátorkészlettel dolgozunk és véges erőforrással. ...
+Erre a lépésre szükség lehet, ha széles operátorkészlettel dolgozunk és véges erőforrással....
+# Tesztek futtatás, kiértékelés (keretprogram)
+Ez a rész valószínűleg shell scripttel oldható meg hatékonyan, esetleg saját programot használnék a shell scripten belül.
